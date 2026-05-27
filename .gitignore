@@ -1,0 +1,7 @@
+.DS_Store
+.eslintcache
+.idea
+.nyc_output
+node_modules
+.dist
+.dist-lib

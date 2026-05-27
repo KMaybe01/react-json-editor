@@ -1,0 +1,453 @@
+:root {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: #111827;
+  background: #f5f7fb;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+}
+
+.demo-shell {
+  min-height: 100%;
+}
+
+.demo-brand {
+  height: 56px;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.demo-header {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.demo-content {
+  padding: 24px;
+  overflow: auto;
+}
+
+.page-stack,
+.side-stack {
+  width: 100%;
+}
+
+.editor-card {
+  min-height: 560px;
+}
+
+.editor-viewport {
+  width: 100%;
+  height: 560px;
+}
+
+.react-jsoneditor-host {
+  width: 100%;
+  height: 100%;
+}
+
+.jse-native-text-mode {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #fff;
+}
+
+.jse-native-text-toolbar {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 8px 12px;
+  border-bottom: 1px solid #f0f0f0;
+  background: #fafafa;
+}
+
+.jse-native-divider {
+  height: 24px;
+}
+
+.jse-native-text-editor-shell {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.jse-native-text-editor-shell.is-hidden {
+  display: none;
+}
+
+.jse-native-text-editor {
+  height: 100%;
+}
+
+.jse-native-text-editor .cm-editor {
+  height: 100%;
+  font-family: var(--jse-font-family-mono, "Cascadia Code"), Consolas, monospace;
+  font-size: var(--jse-font-size-mono, 14px);
+}
+
+.jse-native-text-editor .cm-scroller {
+  overflow: auto;
+}
+
+.jse-native-text-preview {
+  flex: 1 1 auto;
+  overflow: auto;
+  padding: 16px;
+  background: #fff7f6;
+  font-family: var(--jse-font-family-mono, "Cascadia Code"), Consolas, monospace;
+  font-size: var(--jse-font-size-mono, 14px);
+}
+
+.jse-native-text-preview pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.jse-native-text-errors {
+  align-items: flex-start;
+  width: 100%;
+}
+
+.jse-native-text-status {
+  padding: 8px 12px;
+  border-top: 1px solid #f0f0f0;
+  background: #fafafa;
+}
+
+.jse-native-text-mode .ant-alert {
+  margin: 12px;
+}
+
+.jse-native-text-mode .is-selected {
+  border-color: #1677ff;
+  color: #1677ff;
+}
+
+.jse-native-tree-mode {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #fff;
+}
+
+.jse-native-tree-toolbar {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 8px 12px;
+  border-bottom: 1px solid #f0f0f0;
+  background: #fafafa;
+}
+
+.jse-native-tree-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+  padding: 0;
+  outline: none;
+  font-family: var(--jse-font-family-mono, "Cascadia Code"), Consolas, monospace;
+  font-size: var(--jse-font-size-mono, 14px);
+}
+
+.jse-native-tree-welcome {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.jse-native-tree-content {
+  padding: 8px 0;
+}
+
+.jse-tree-node {
+  user-select: none;
+}
+
+.jse-tree-node-header {
+  display: flex;
+  align-items: center;
+  height: 28px;
+  cursor: default;
+}
+
+.jse-tree-expand-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  font-size: 10px;
+  cursor: pointer;
+  color: #888;
+  flex-shrink: 0;
+  border-radius: 3px;
+}
+
+.jse-tree-expand-button:hover {
+  background: #e8e8e8;
+  color: #333;
+}
+
+.jse-tree-bracket {
+  color: #4a90d9;
+  font-weight: 500;
+}
+
+.jse-tree-summary {
+  color: #999;
+  margin-left: 4px;
+  font-size: 12px;
+}
+
+.jse-tree-node-children {
+  position: relative;
+}
+
+.jse-tree-empty {
+  display: flex;
+  align-items: center;
+  height: 24px;
+}
+
+.jse-tree-property-row,
+.jse-tree-array-item-row {
+  display: flex;
+  align-items: center;
+  min-height: 24px;
+  cursor: default;
+}
+
+.jse-tree-property-row:hover,
+.jse-tree-array-item-row:hover {
+  background: #f5f5f5;
+}
+
+.jse-tree-key {
+  color: #881391;
+  margin-right: 2px;
+}
+
+.jse-tree-colon {
+  margin-right: 4px;
+  color: #333;
+}
+
+.jse-tree-index {
+  color: #999;
+  margin-right: 4px;
+  font-size: 12px;
+}
+
+.jse-tree-value {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.jse-value-string {
+  color: #0b7500;
+}
+
+.jse-value-number {
+  color: #164;
+}
+
+.jse-value-boolean {
+  color: #00f;
+}
+
+.jse-value-null {
+  color: #999;
+}
+
+.jse-value-array,
+.jse-value-object {
+  color: #333;
+}
+
+.jse-native-tree-errors {
+  padding: 8px 12px;
+  border-top: 1px solid #f0f0f0;
+  background: #fff7f6;
+}
+
+.jse-native-tree-error-item {
+  padding: 2px 0;
+}
+
+.jse-theme-dark .jse-native-tree-mode {
+  background: #111827;
+}
+
+.jse-theme-dark .jse-native-tree-toolbar {
+  background: #0f172a;
+  border-color: #1f2937;
+}
+
+.jse-theme-dark .jse-native-tree-body {
+  color: #e5e7eb;
+}
+
+.jse-theme-dark .jse-tree-property-row:hover,
+.jse-theme-dark .jse-tree-array-item-row:hover {
+  background: #1f2937;
+}
+
+.jse-theme-dark .jse-tree-bracket {
+  color: #60a5fa;
+}
+
+.jse-theme-dark .jse-tree-key {
+  color: #c084fc;
+}
+
+.jse-theme-dark .jse-value-string {
+  color: #4ade80;
+}
+
+.jse-theme-dark .jse-value-number {
+  color: #2dd4bf;
+}
+
+.jse-theme-dark .jse-value-boolean {
+  color: #60a5fa;
+}
+
+.jse-theme-dark .jse-value-null {
+  color: #6b7280;
+}
+
+.jse-theme-dark .jse-tree-expand-button:hover {
+  background: #374151;
+  color: #e5e7eb;
+}
+
+.jse-theme-dark .jse-native-tree-mode .jse-native-text-mode {
+  background: #111827;
+}
+
+.jse-theme-dark .jse-native-text-toolbar,
+.jse-theme-dark .jse-native-text-status {
+  background: #0f172a;
+  border-color: #1f2937;
+}
+
+.jse-theme-dark .jse-native-text-editor .cm-editor {
+  background: #111827;
+  color: #e5e7eb;
+}
+
+.jse-theme-dark .jse-native-text-editor .cm-gutters {
+  background: #111827;
+  color: #9ca3af;
+  border-color: #1f2937;
+}
+
+.jse-theme-dark .jse-native-text-preview {
+  background: #1f2937;
+  color: #e5e7eb;
+}
+
+.custom-pink-theme {
+  --jse-theme-color: #ec1897;
+  --jse-theme-color-highlight: #f553b5;
+}
+
+.custom-class-highlight {
+  --jse-contents-background-color: #bfff66;
+}
+
+.jse-json-node.custom-class-boolean .jse-value {
+  background: #ffb5c2;
+  color: #1a1a1a;
+}
+
+.custom-copy-button {
+  background: #ff3e00 !important;
+}
+
+.custom-copy-button:hover,
+.custom-copy-button:active {
+  background: #ff632f !important;
+}
+
+.jse-react-password {
+  padding: 0 5px;
+}
+
+.jse-react-password:hover {
+  background: #ededed;
+}
+
+.jse-react-evaluator {
+  cursor: pointer;
+}
+
+.jse-react-editor-inline {
+  align-items: center;
+}
+
+.jse-react-inline-input {
+  min-width: 240px;
+}
+
+.jse-theme-dark {
+  background: #000;
+  color: #fff;
+}
+
+.jse-font-small {
+  --jse-font-size-mono: 12px;
+}
+
+.jse-font-normal {
+  --jse-font-size-mono: 14px;
+}
+
+.jse-font-large {
+  --jse-font-size-mono: 20px;
+}
+
+.jse-theme-big {
+  --jse-theme-color: #ff3e00;
+  --jse-theme-color-highlight: #fd5e2d;
+  --jse-menu-button-size: 48px;
+  --jse-font-family: Courier New;
+  --jse-font-family-mono: Courier New;
+  --jse-font-size: 28px;
+  --jse-font-size-mono: 28px;
+  --jse-padding: 10px;
+  --jse-button-primary-background: var(--jse-theme-color);
+  --jse-button-primary-background-highlight: #e74c1c;
+  --jse-item-is-active-bg: #fd5e2d;
+  --jse-message-error-background: #f6c5c0;
+  --jse-message-error-color: #ee5341;
+  --jse-message-warning-background: #ffe198;
+  --jse-message-warning-color: #fdc539;
+  --jse-message-success-background: #cde3ac;
+  --jse-message-success-color: #9ac45d;
+  --jse-context-menu-pointer-size: 32px;
+  --jse-context-menu-background: var(--jse-theme-color);
+  --jse-context-menu-background-highlight: #ea3600;
+  --jse-context-menu-pointer-background: var(--jse-context-menu-background);
+  --jse-context-menu-pointer-background-highlight: var(--jse-context-menu-background-highlight);
+  --jse-context-menu-pointer-color: var(--jse-context-menu-color);
+  --jse-context-menu-color: #fff;
+  --jse-context-menu-color-disabled: rgba(255, 255, 255, 0.4);
+  --jse-context-menu-separator-color: rgba(255, 255, 255, 0.2);
+  background: #ffe2d8;
+}
